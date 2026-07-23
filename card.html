@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brian Daniel | River City Wood Co. — Digital Business Card</title>
+<meta name="description" content="Contact card for Brian Daniel, River City Wood Co. — custom woodworking &amp; carpentry, Ooltewah, TN.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  body.card-page { display: flex; justify-content: center; padding: 48px 16px; }
+  .card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--bg-alt);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 40px 32px;
+    text-align: center;
+  }
+  .card-logo { width: 88px; height: auto; margin: 0 auto 20px; display: block; }
+  .card h1 { font-size: 26px; margin-bottom: 4px; }
+  .card-title { color: var(--accent); font-size: 14px; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 24px; }
+  .card-org { color: var(--tan); font-weight: 500; margin-bottom: 2px; }
+  .card-actions { display: flex; flex-direction: column; gap: 12px; margin: 28px 0; }
+  .card-actions a {
+    display: block;
+    padding: 14px 18px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    color: var(--tan);
+    font-size: 15px;
+  }
+  .card-actions a.primary { background: var(--accent); color: #0b0a09; font-weight: 600; border-color: var(--accent); }
+  .card-address { font-size: 13px; color: var(--tan-dim); margin-bottom: 28px; }
+  .qr-wrap { padding-top: 24px; border-top: 1px solid var(--line); }
+  .qr-wrap p { font-size: 13px; margin-bottom: 14px; }
+  .qr-wrap img { width: 200px; height: 200px; border-radius: 8px; background: #fff; padding: 10px; }
+  .back-link { display: inline-block; margin-top: 28px; font-size: 13px; color: var(--tan-dim); }
+</style>
+</head>
+<body class="card-page">
+
+<div class="card">
+  <img src="images/logo.png" alt="River City Wood Co." class="card-logo">
+  <h1>Brian Daniel</h1>
+  <p class="card-title">Owner / Craftsman</p>
+  <p class="card-org">River City Wood Co.</p>
+  <p class="card-address">8299 River Birch Loop<br>Ooltewah, TN 37363</p>
+
+  <div class="card-actions">
+    <a href="card.vcf" class="primary" download="Brian-Daniel-River-City-Wood-Co.vcf">+ Add to Contacts</a>
+    <a href="tel:16154298343">Call (615) 429-8343</a>
+    <a href="mailto:rivercitywoodco@gmail.com">rivercitywoodco@gmail.com</a>
+    <a href="https://rivercitywoodco.com">rivercitywoodco.com</a>
+  </div>
+
+  <div class="qr-wrap">
+    <p>Scan to save this card or pull it up again later</p>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=400x400&margin=8&data=https%3A%2F%2Frivercitywoodco.com%2Fcard.html" alt="QR code linking to this business card" width="200" height="200" loading="lazy">
+  </div>
+
+  <a href="index.html" class="back-link">&larr; Back to full site</a>
+</div>
+
+</body>
+</html>
